@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "cn": "鎏金雕花装饰柜",
+    "en": "Gilt Carved Cabinet",
+    "cat": "柜架",
+    "img": "p01.webp"
+  },
+  {
+    "id": 2,
+    "cn": "皇宫主人椅",
+    "en": "Imperial Host Chair",
+    "cat": "座椅",
+    "img": "p02.webp"
+  },
+  {
+    "id": 3,
+    "cn": "凡尔赛扶手椅",
+    "en": "Versailles Armchair",
+    "cat": "座椅",
+    "img": "p03.webp"
+  },
+  {
+    "id": 4,
+    "cn": "御制台球桌",
+    "en": "Royal Billiard Table",
+    "cat": "桌几",
+    "img": "p04.webp"
+  },
+  {
+    "id": 5,
+    "cn": "拼花高柜",
+    "en": "Marquetry High Cabinet",
+    "cat": "柜架",
+    "img": "p05.webp"
+  },
+  {
+    "id": 6,
+    "cn": "翡翠长榻",
+    "en": "Emerald Daybed",
+    "cat": "沙发",
+    "img": "p06.webp"
+  },
+  {
+    "id": 7,
+    "cn": "蓝调组合沙发",
+    "en": "Blue Salon Sofa",
+    "cat": "沙发",
+    "img": "p07.webp"
+  },
+  {
+    "id": 8,
+    "cn": "贝壳拼花长桌",
+    "en": "Shell Marquetry Table",
+    "cat": "桌几",
+    "img": "p08.webp"
+  },
+  {
+    "id": 9,
+    "cn": "鎏金边几台灯",
+    "en": "Gilt Side Table & Lamp",
+    "cat": "桌几",
+    "img": "p09.webp"
+  },
+  {
+    "id": 10,
+    "cn": "金箔圆凳",
+    "en": "Gold Leaf Stool",
+    "cat": "桌几",
+    "img": "p10.webp"
+  },
+  {
+    "id": 11,
+    "cn": "绿丝绒单人椅",
+    "en": "Green Velvet Chair",
+    "cat": "座椅",
+    "img": "p11.webp"
+  },
+  {
+    "id": 12,
+    "cn": "粉黛贵妃榻",
+    "en": "Blush Chaise Longue",
+    "cat": "沙发",
+    "img": "p12.webp"
+  },
+  {
+    "id": 13,
+    "cn": "镶嵌床尾箱",
+    "en": "Inlaid Bed-end Chest",
+    "cat": "柜架",
+    "img": "p13.webp"
+  },
+  {
+    "id": 14,
+    "cn": "玫瑰高背椅",
+    "en": "Rose High-back Chair",
+    "cat": "座椅",
+    "img": "p14.webp"
+  },
+  {
+    "id": 15,
+    "cn": "翡翠三人沙发",
+    "en": "Emerald Three-seat Sofa",
+    "cat": "沙发",
+    "img": "p15.webp"
+  },
+  {
+    "id": 16,
+    "cn": "经典餐椅",
+    "en": "Classic Dining Chair",
+    "cat": "座椅",
+    "img": "p16.webp"
+  },
+  {
+    "id": 17,
+    "cn": "凡尔赛玻璃酒柜",
+    "en": "Versailles Display Cabinet",
+    "cat": "柜架",
+    "img": "p17.webp"
+  },
+  {
+    "id": 18,
+    "cn": "雕花扶手椅",
+    "en": "Carved Armchair",
+    "cat": "座椅",
+    "img": "p18.webp"
+  },
+  {
+    "id": 19,
+    "cn": "双翼高背椅",
+    "en": "Wingback Chair",
+    "cat": "座椅",
+    "img": "p19.webp"
+  },
+  {
+    "id": 20,
+    "cn": "宫廷梳妆台",
+    "en": "Palace Dressing Table",
+    "cat": "柜架",
+    "img": "p20.webp"
+  },
+  {
+    "id": 21,
+    "cn": "贝壳拼花茶几",
+    "en": "Shell Marquetry Coffee Table",
+    "cat": "桌几",
+    "img": "p21.webp"
+  },
+  {
+    "id": 22,
+    "cn": "宫廷高背扶手椅",
+    "en": "Palace High-back Armchair",
+    "cat": "座椅",
+    "img": "p22.webp"
+  },
+  {
+    "id": 23,
+    "cn": "月牙弧形沙发",
+    "en": "Crescent Sofa",
+    "cat": "沙发",
+    "img": "p23.webp"
+  },
+  {
+    "id": 24,
+    "cn": "鎏金玻璃陈列柜",
+    "en": "Gilt Display Cabinet",
+    "cat": "柜架",
+    "img": "p24.webp"
+  },
+  {
+    "id": 25,
+    "cn": "圆镜梳妆台",
+    "en": "Round Mirror Dresser",
+    "cat": "柜架",
+    "img": "p25.webp"
+  },
+  {
+    "id": 26,
+    "cn": "方镜梳妆台",
+    "en": "Square Mirror Dresser",
+    "cat": "柜架",
+    "img": "p26.webp"
+  }
+]

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>预约品鉴 | 阿斯那 Asnaghi 法式宫廷家具</title>
+<meta name="description" content="预约阿斯那 Asnaghi 法式宫廷家具到店品鉴、高端家居定制与全屋定制系统解决方案咨询。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header solid">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><span class="brand-mark">A</span><span class="brand-text"><strong>Asnaghi</strong><small>阿斯那 · 法式宫廷家具</small></span></a>
+    <button class="menu-toggle" aria-label="打开菜单"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">首页</a><a href="products.html">产品系列</a><a href="about.html">品牌故事</a>
+      <a href="about.html#craft">匠心工艺</a><a href="contact.html" class="active">预约品鉴</a><a href="en.html" class="lang">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="wrap">
+    <p class="eyebrow">Private Viewing · 预约品鉴</p>
+    <h1>赴一场宫殿之约</h1>
+    <p>专为社会精英和名流定制可以传世的豪宅家居。留下您的需求，我们将为您安排专属品鉴与定制咨询。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap form-layout">
+    <div class="reveal">
+      <p class="eyebrow">For Whom · 为您而设</p>
+      <h2 class="section-title">法式高奢家具，<br><em>为懂它的人而作</em></h2>
+      <div class="ornament" style="justify-content:flex-start"><span>✦</span></div>
+      <p class="lead">目标客群：140㎡ 以上别墅、大平层；年龄层次 30–60 岁。代名词：高调、奢侈、舒适、享受、性价比。</p>
+      <p class="lead">企业定位：高端家居产品和全屋定制系统解决方案的供应商。无论是单件臻品，还是全屋整体配套，我们都能从设计、制造到落地，提供一体化服务。</p>
+      <div class="material-list" style="margin-top:36px">
+        <div class="material"><strong>整体配套</strong><span>客厅 · 餐厅 · 书房 · 卧室</span></div>
+        <div class="material"><strong>高端定制</strong><span>颜色 · 尺寸 · 面料 · 色板</span></div>
+        <div class="material"><strong>工厂直供</strong><span>四十年制造经验 · 自主设计</span></div>
+      </div>
+      <p class="small-note" style="margin-top:28px;line-height:2">企业作风：迅速反应、马上行动；日事日毕、日清日高。<br>服务理念：用户永远是对的。质量理念：每一处细节都用心去完成。</p>
+    </div>
+
+    <div class="form-box reveal d1">
+      <p class="eyebrow">Booking Form</p>
+      <h2 style="font-size:32px;letter-spacing:.08em;margin-bottom:8px">预约品鉴</h2>
+      <p class="small-note" style="margin-bottom:30px">请填写以下信息，带 * 为必填项</p>
+
+      <form id="bookingForm">
+        <div class="form-row">
+          <div class="field"><label for="f-name">姓名 *</label><input id="f-name" name="name" type="text" required placeholder="您的称呼"></div>
+          <div class="field"><label for="f-phone">联系电话 *</label><input id="f-phone" name="phone" type="tel" required pattern="[0-9+\-\s]{7,20}" placeholder="方便联系您的号码"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="f-city">所在城市</label><input id="f-city" name="city" type="text" placeholder="例如：杭州"></div>
+          <div class="field"><label for="f-area">户型面积</label>
+            <select id="f-area" name="area">
+              <option value="">请选择</option><option>140㎡ 以下</option><option>140–200㎡</option><option>200–300㎡</option><option>300–500㎡</option><option>500㎡ 以上</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="f-series">意向系列</label>
+          <select id="f-series" name="series">
+            <option value="">请选择</option><option>宫廷座椅</option><option>法式沙发</option><option>拼花桌几</option><option>柜架梳妆</option><option>全屋整体配套 / 高端定制</option>
+          </select>
+        </div>
+        <div class="field"><label for="interestNote">留言 / 需求</label><textarea id="interestNote" name="message" placeholder="例如：希望了解某款产品、全屋色板定制、到店时间等"></textarea></div>
+        <button class="btn solid" type="submit" style="width:100%;justify-content:center">提交预约 <span class="arrow">→</span></button>
+        <p class="form-note">提交后本页面会生成一段预约信息，可一键复制后通过官方渠道发送给品牌顾问。我们不会在网站上收集或存储您的个人信息。</p>
+      </form>
+
+      <div class="form-success" id="formSuccess">
+        <h3>预约信息已生成 ✦</h3>
+        <p>感谢您的关注。请复制以下内容，通过官方微信、电话或邮件发送给品牌顾问，我们将尽快为您安排专属品鉴。</p>
+        <textarea id="formOutput" readonly></textarea>
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn solid" id="copyBtn">复制预约信息</button>
+          <button class="btn dark" id="againBtn">再填一份</button>
+          <a class="btn dark" href="products.html">继续看产品</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section alt" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">FAQ · 选品答疑</p>
+      <h2 class="section-title">关于阿斯那，<em>您可能想问</em></h2>
+      <div class="ornament"><span>✦</span></div>
+    </div>
+    <div style="max-width:860px;margin:0 auto" class="reveal">
+      <div class="faq-item"><h4>全青鎏光皮会不会难打理？</h4><p>这是我们特别定制的全青鎏光皮，按奢侈品包的工艺制作，隐隐闪闪，有布的舒适度，也有皮的质感。它确实比普通皮需要更细致一点儿的养护；如果家里有小孩，我们会建议换更耐用的面料。阿斯那自有工厂，后期维护、换面都方便。</p></div>
+      <div class="faq-item"><h4>为什么阿斯那的家具不便宜？</h4><p>进口榉木与德国 SG 木皮、野生深海白蝶贝、孔雀石与紫水晶、纯手工雕刻与 100% 手工镶嵌、古法贴金箔——材料与工时决定了它的价值。几乎所有客户都会说贵，但最终选择阿斯那的人，看重的是可以传世的那份质感。</p></div>
+      <div class="faq-item"><h4>金色太重，可以换颜色吗？</h4><p>可以。我们是工厂，换颜色对我们来说很简单：您可以提供全屋定制的色板，我们按您的色做；也可以由我们为您做色板。先了解家里的装修色调，再一起定方案。</p></div>
+      <div class="faq-item"><h4>手工金箔看起来不够平整、沙发坐感偏硬？</h4><p>手工贴金箔会保留自然的肌理与手工痕迹，这正是古法金工艺的味道，而非贴纸般的机械平整。坐感与抱枕软硬属于个人偏好，强烈建议到店试坐，我们可以按您的习惯调整软包与配饰。</p></div>
+      <div class="faq-item"><h4>贝壳、孔雀石、紫水晶有什么讲究？</h4><p>贝壳在古代曾作为货币使用，是海洋珠宝，寓意珍贵、美好和自然；我们采用野生深海白蝶贝，散发天然的人鱼姬光泽。孔雀石属于半宝石，是守护之石；紫水晶寓意聚财，海马是吉祥的动物，珊瑚象征长寿与幸福。海底乐趣的茶室设计，正是效仿古代皇室的生活。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap reveal">
+    <p class="eyebrow" style="color:var(--gold-light)">Our Vision · 我们的愿景</p>
+    <h2>为全球家庭创造理想的居家生活</h2>
+    <p>Creating an Ideal Home Life for Global Families · 中国浙江台州玉环</p>
+    <a class="btn solid" href="products.html">再看一眼产品 <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="index.html" style="margin-bottom:20px"><span class="brand-mark">A</span><span class="brand-text"><strong>Asnaghi</strong><small>阿斯那 · 法式宫廷家具</small></span></a><p>广告语：豪宅家居 艺术典范<br>承载百年皇室贵族文化，经典奢华之下永恒的魅力。</p></div>
+      <div><h4>探索</h4><ul><li><a href="index.html">首页</a></li><li><a href="products.html">产品系列</a></li><li><a href="about.html">品牌故事</a></li><li><a href="en.html">English</a></li></ul></div>
+      <div><h4>服务</h4><ul><li><a href="contact.html">预约品鉴</a></li><li><a href="contact.html#faq">选品答疑</a></li><li>高端家居定制</li><li>全屋定制系统解决方案</li></ul></div>
+      <div><h4>关于我们</h4><p>浙江阿斯那家具有限公司<br>浙江好人家家具有限公司<br>始创于 1986 年 · 中国浙江台州玉环</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Asnaghi 阿斯那 · 浙江阿斯那家具有限公司</span><span>豪宅家居 艺术典范</span></div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

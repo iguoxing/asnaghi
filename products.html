@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>产品系列 | 阿斯那 Asnaghi 法式宫廷家具</title>
+<meta name="description" content="阿斯那 Asnaghi 法式宫廷家具产品系列：宫廷座椅、法式沙发、贝壳拼花桌几、柜架梳妆，26 款臻品在线品鉴。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Serif+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header solid">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span class="brand-text"><strong>Asnaghi</strong><small>阿斯那 · 法式宫廷家具</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="打开菜单"><span></span><span></span><span></span></button>
+    <nav class="nav">
+      <a href="index.html">首页</a>
+      <a href="products.html" class="active">产品系列</a>
+      <a href="about.html">品牌故事</a>
+      <a href="about.html#craft">匠心工艺</a>
+      <a href="contact.html">预约品鉴</a>
+      <a href="en.html" class="lang">EN</a>
+    </nav>
+  </div>
+</header>
+
+<section class="page-banner">
+  <div class="wrap">
+    <p class="eyebrow">Collections · 产品系列</p>
+    <h1>法式宫廷臻品</h1>
+    <p>以木皮镶嵌与原木沙金为核心工艺，纯手工雕刻、天然贝壳拼花、古法贴金箔，成就可以传世的豪宅家居。</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-cat="全部">全部 · <span id="productCount">26</span></button>
+      <button class="filter-btn" data-cat="座椅">宫廷座椅</button>
+      <button class="filter-btn" data-cat="沙发">法式沙发</button>
+      <button class="filter-btn" data-cat="桌几">拼花桌几</button>
+      <button class="filter-btn" data-cat="柜架">柜架梳妆</button>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+    <p class="small-note" style="text-align:center;margin-top:46px">点击任意产品可查看大图 · 页面图片均为阿斯那法式宫廷系列实拍白底图</p>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap reveal">
+    <p class="eyebrow" style="color:var(--gold-light)">Bespoke Service · 高端定制</p>
+    <h2>我们是工厂，颜色与尺寸都可以谈</h2>
+    <p>换颜色、按你的全屋色板定制、或由我们提供色板，全屋定制系统解决方案为您而设。</p>
+    <a class="btn solid" href="contact.html">预约定制咨询 <span class="arrow">→</span></a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" style="margin-bottom:20px"><span class="brand-mark">A</span><span class="brand-text"><strong>Asnaghi</strong><small>阿斯那 · 法式宫廷家具</small></span></a>
+        <p>广告语：豪宅家居 艺术典范<br>承载百年皇室贵族文化，经典奢华之下永恒的魅力。</p>
+      </div>
+      <div><h4>探索</h4><ul><li><a href="index.html">首页</a></li><li><a href="products.html">产品系列</a></li><li><a href="about.html">品牌故事</a></li><li><a href="en.html">English</a></li></ul></div>
+      <div><h4>服务</h4><ul><li><a href="contact.html">预约品鉴</a></li><li><a href="contact.html#faq">选品答疑</a></li><li>高端家居定制</li><li>全屋定制系统解决方案</li></ul></div>
+      <div><h4>关于我们</h4><p>浙江阿斯那家具有限公司<br>浙江好人家家具有限公司<br>始创于 1986 年 · 中国浙江台州玉环</p></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 Asnaghi 阿斯那 · 浙江阿斯那家具有限公司</span><span>Maison Asnaghi · French Palace Collection</span></div>
+  </div>
+</footer>
+
+<!-- lightbox -->
+<div class="lightbox" id="lightbox">
+  <button class="lb-close" id="lbClose" aria-label="关闭">×</button>
+  <div class="lb-inner">
+    <div class="lb-photo"><img id="lbImg" src="" alt=""></div>
+    <div class="lb-info">
+      <p class="eyebrow" id="lbCat"></p>
+      <h2 id="lbTitle"></h2>
+      <div class="en" id="lbEn"></div>
+      <div class="ornament" style="justify-content:flex-start"><span>✦</span></div>
+      <p>传承法国传统雕刻工艺，100% 手工镶嵌。天然木材原料与手工精雕细琢，款款产品汇聚欧洲艺术，内蕴经典。</p>
+      <a class="btn" id="lbLink" href="contact.html">咨询此款 <span class="arrow">→</span></a>
+      <div class="lb-nav">
+        <button class="btn dark" id="lbPrev">← 上一款</button>
+        <button class="btn dark" id="lbNext">下一款 →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
