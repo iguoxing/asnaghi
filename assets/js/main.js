@@ -1,6 +1,8 @@
 /* Asnaghi 阿斯那 · 官网交互脚本 */
 (function () {
   'use strict';
+  var BASE = (function () { var s = document.currentScript; return (s && s.dataset.base) || ''; })();
+  var IS_EN = document.documentElement.lang === 'en';
 
   /* ---------- header ---------- */
   var header = document.querySelector('.site-header');
@@ -64,11 +66,11 @@
       filtered = list;
       grid.innerHTML = list.map(function (p) {
         return '<article class="product-card reveal" data-id="' + p.id + '">' +
-          '<div class="product-photo"><img loading="lazy" src="assets/products/' + esc(p.img) + '" alt="' + esc(p.cn) + '"></div>' +
+          '<div class="product-photo"><img loading="lazy" src="' + BASE + 'assets/products/' + esc(p.img) + '" alt="' + esc(p.cn) + '"></div>' +
           '<div class="idx">NO. ' + String(p.id).padStart(2, '0') + '</div>' +
-          '<h3>' + esc(p.cn) + '</h3>' +
-          '<div class="en">' + esc(p.en) + '</div>' +
-          '<div class="tag">' + esc(p.cat) + ' · 法式宫廷系列</div>' +
+          '<h3>' + esc(IS_EN ? p.en : p.cn) + '</h3>' +
+          '<div class="en">' + esc(IS_EN ? p.cn : p.en) + '</div>' +
+          '<div class="tag">' + esc(p.cat) + (IS_EN ? ' · French Palace Collection' : ' · 法式宫廷系列') + '</div>' +
           '</article>';
       }).join('');
       grid.querySelectorAll('.product-card').forEach(function (card) {
@@ -89,12 +91,12 @@
       if (i < 0) return;
       current = i;
       var p = filtered[i];
-      lbImg.src = 'assets/products/full_' + p.img;
+      lbImg.src = BASE + 'assets/products/full_' + p.img;
       lbImg.alt = p.cn;
-      lbTitle.textContent = p.cn;
-      lbEn.textContent = p.en;
-      lbCat.textContent = p.cat + ' · 法式宫廷系列 · NO.' + String(p.id).padStart(2, '0');
-      lbLink.href = 'contact.html?product=' + encodeURIComponent(p.cn);
+      lbTitle.textContent = IS_EN ? p.en : p.cn;
+      lbEn.textContent = IS_EN ? p.cn : p.en;
+      lbCat.textContent = p.cat + (IS_EN ? ' · French Palace Collection · NO.' : ' · 法式宫廷系列 · NO.') + String(p.id).padStart(2, '0');
+      lbLink.href = BASE + 'contact.html?product=' + encodeURIComponent(p.cn);
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
     }
@@ -119,7 +121,7 @@
       if (e.key === 'ArrowRight') step(1);
     });
 
-    fetch('assets/products.json')
+    fetch(BASE + 'assets/products.json')
       .then(function (r) { if (!r.ok) throw new Error('products.json 加载失败'); return r.json(); })
       .then(function (data) {
         all = data;
@@ -155,14 +157,14 @@
       if (!form.checkValidity()) { form.reportValidity(); return; }
       var d = new FormData(form);
       var text = [
-        '【阿斯那 · 预约品鉴】',
+        (IS_EN ? '[Asnaghi · Private Viewing]' : '【阿斯那 · 预约品鉴】'),
         '姓名：' + (d.get('name') || ''),
         '电话：' + (d.get('phone') || ''),
         '城市：' + (d.get('city') || ''),
         '户型面积：' + (d.get('area') || ''),
         '意向系列：' + (d.get('series') || ''),
         '留言：' + (d.get('message') || ''),
-        '来源：阿斯那官网'
+        (IS_EN ? 'Source: Asnaghi official website' : '来源：阿斯那官网')
       ].join('\n');
       var out = document.getElementById('formOutput');
       if (out) out.value = text;
